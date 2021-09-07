@@ -9,3 +9,5 @@ Most databases use structured query language (SQL) for writing and querying data
 ### DBMS(Database Management System)
 DBMS is a database software program that serves as an interface between the database and its end users or programs, allowing users to retrieve, update, and manage how the information is organized and optimized.
 **examples of popular database software**:- MySQL, Microsoft Access, Microsoft SQL Server, FileMaker Pro, Oracle Database, and dBASE. 
+###SQL
+SQL is a programming language used by nearly all relational databases to query, manipulate, and define data, and to provide access control.
